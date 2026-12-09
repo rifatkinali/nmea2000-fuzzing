@@ -187,7 +187,7 @@ These reports do not stop the fuzzer.
 | 18 Oct 2026 | Maintainer review on the pull request; follow-up commit a97a1c9 |
 | 19 Oct 2026 | Pull request merged; version 4.25.1 (commit 8d101b3, change log entry 19.10.2026) |
 | 9 Dec 2026 | Asked the maintainer to create GitHub security advisories, through which GitHub can assign the CVE IDs |
-| this publication | details, harnesses and inputs published |
+| 9 Dec 2026 | Details, harnesses and inputs published in this repository |
 
 The notice ([#491](https://github.com/ttlappalainen/NMEA2000/issues/491)) said the details would be held until 6 January 2027. The release
 of 4.25.1 on 19 October 2026 ended that period early, as the pull request had said
